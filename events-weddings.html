@@ -48,7 +48,9 @@
 
   <main id="main-content">
     <section class="page-hero" aria-label="Events and weddings hero">
-      <img class="page-hero-image" src="images/events-weddings.jpg" alt="Wedding and event media by Bishops Media" />
+      <video class="page-hero-image page-hero-video" autoplay muted playsinline loop poster="https://placehold.co/1600x900/e5e7eb/6b7280?text=Events+%2F+Weddings">
+        <source src="videos/wedding_broll.webm" type="video/webm" />
+      </video>
       <div class="page-hero-overlay"></div>
 
       <div class="page-hero-content">
@@ -76,23 +78,26 @@
       </div>
 
       <div class="gallery-grid events-gallery-grid" data-gallery>
-        <button class="gallery-tile wide crop-left" type="button" data-gallery-item data-gallery-index="0" aria-label="Open events and weddings photo 1">
-          <img src="images/events-weddings.jpg" alt="Events and weddings media example 1" loading="lazy" />
+        <button class="gallery-tile video-tile wide crop-left" type="button" data-gallery-item data-gallery-kind="video" data-video-src="videos/wedding_broll.webm" data-video-poster="https://placehold.co/1400x800/e5e7eb/6b7280?text=Wedding+B-Roll" data-gallery-index="0" aria-label="Open wedding b-roll video">
+          <video muted playsinline loop preload="metadata" poster="https://placehold.co/1400x800/e5e7eb/6b7280?text=Wedding+B-Roll">
+            <source src="videos/wedding_broll.webm" type="video/webm" />
+          </video>
+          <span class="play-mark" aria-hidden="true">▶</span>
         </button>
-        <button class="gallery-tile tall crop-top" type="button" data-gallery-item data-gallery-index="1" aria-label="Open events and weddings photo 2">
-          <img src="https://placehold.co/900x1200/e5e7eb/6b7280?text=Events+%2F+Weddings" alt="Events and weddings media example 2" loading="lazy" />
+        <button class="gallery-tile tall crop-top" type="button" data-gallery-item data-gallery-index="1" aria-label="Open events and weddings photo 1">
+          <img src="https://placehold.co/900x1200/e5e7eb/6b7280?text=Events+%2F+Weddings" alt="Events and weddings media example 1" loading="lazy" />
         </button>
-        <button class="gallery-tile medium crop-right" type="button" data-gallery-item data-gallery-index="2" aria-label="Open events and weddings photo 3">
-          <img src="https://placehold.co/1200x800/e5e7eb/6b7280?text=Event+Coverage" alt="Events and weddings media example 3" loading="lazy" />
+        <button class="gallery-tile medium crop-right" type="button" data-gallery-item data-gallery-index="2" aria-label="Open events and weddings photo 2">
+          <img src="https://placehold.co/1200x800/e5e7eb/6b7280?text=Event+Coverage" alt="Events and weddings media example 2" loading="lazy" />
         </button>
-        <button class="gallery-tile small crop-bottom" type="button" data-gallery-item data-gallery-index="3" aria-label="Open events and weddings photo 4">
-          <img src="https://placehold.co/800x800/e5e7eb/6b7280?text=Wedding+Film" alt="Events and weddings media example 4" loading="lazy" />
+        <button class="gallery-tile small crop-bottom" type="button" data-gallery-item data-gallery-index="3" aria-label="Open events and weddings photo 3">
+          <img src="https://placehold.co/800x800/e5e7eb/6b7280?text=Wedding+Film" alt="Events and weddings media example 3" loading="lazy" />
         </button>
-        <button class="gallery-tile medium crop-top" type="button" data-gallery-item data-gallery-index="4" aria-label="Open events and weddings photo 5">
-          <img src="https://placehold.co/1200x900/e5e7eb/6b7280?text=Cinematic+Moments" alt="Events and weddings media example 5" loading="lazy" />
+        <button class="gallery-tile medium crop-top" type="button" data-gallery-item data-gallery-index="4" aria-label="Open events and weddings photo 4">
+          <img src="https://placehold.co/1200x900/e5e7eb/6b7280?text=Cinematic+Moments" alt="Events and weddings media example 4" loading="lazy" />
         </button>
-        <button class="gallery-tile wide crop-right" type="button" data-gallery-item data-gallery-index="5" aria-label="Open events and weddings photo 6">
-          <img src="https://placehold.co/1400x800/e5e7eb/6b7280?text=Highlight+Coverage" alt="Events and weddings media example 6" loading="lazy" />
+        <button class="gallery-tile wide crop-right" type="button" data-gallery-item data-gallery-index="5" aria-label="Open events and weddings photo 5">
+          <img src="https://placehold.co/1400x800/e5e7eb/6b7280?text=Highlight+Coverage" alt="Events and weddings media example 5" loading="lazy" />
         </button>
       </div>
     </section>
@@ -173,6 +178,7 @@
     <button class="lightbox-control lightbox-prev" type="button" data-lightbox-prev aria-label="Previous image">‹</button>
     <figure class="lightbox-frame">
       <img src="" alt="" data-lightbox-image />
+      <video data-lightbox-video controls playsinline preload="metadata"></video>
     </figure>
     <button class="lightbox-control lightbox-next" type="button" data-lightbox-next aria-label="Next image">›</button>
   </div>

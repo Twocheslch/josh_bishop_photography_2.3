@@ -8,6 +8,7 @@ events-weddings.html
 index.html
 README.md
 real-estate-media.html
+video-marketing-ads.html
 images\example_shots_of_real_estate
 images\logo
 images\video_thumbnails
@@ -42,6 +43,7 @@ scripts\main.js
 styles\styles.css
 videos\video_ad_service_examples
 videos\b_roll_sugar_city.webm
+videos\wedding_broll.webm
 videos\video_ad_service_examples\joesph_smith_reel.webm
 videos\video_ad_service_examples\pest_informative.webm
 videos\video_ad_service_examples\tied_up.webm
