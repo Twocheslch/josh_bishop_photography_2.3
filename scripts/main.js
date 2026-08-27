@@ -99,6 +99,10 @@ function setGalleryMedia(index) {
     }
     lightboxVideo.hidden = false;
     lightboxVideo.load();
+    const playPromise = lightboxVideo.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
     return;
   }
 

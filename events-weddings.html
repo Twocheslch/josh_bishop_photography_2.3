@@ -57,8 +57,7 @@
         <p class="eyebrow">Events / Weddings</p>
         <h1><span>Events</span> <span>Weddings</span></h1>
         <div class="hero-actions">
-          <a class="button primary" href="#gallery">View Gallery</a>
-          <a class="button ghost" href="#contact">Book Now</a>
+          <a class="button primary" href="#contact">Book Now</a>
         </div>
       </div>
     </section>
@@ -71,36 +70,6 @@
       </div>
     </section>
 
-    <section class="gallery-section section-padding" id="gallery" aria-labelledby="gallery-title">
-      <div class="section-kicker">Gallery</div>
-      <div class="section-heading-grid">
-        <h2 id="gallery-title">Event<br>Stories</h2>
-      </div>
-
-      <div class="gallery-grid events-gallery-grid" data-gallery>
-        <button class="gallery-tile video-tile wide crop-left" type="button" data-gallery-item data-gallery-kind="video" data-video-src="videos/wedding_broll.webm" data-video-poster="https://placehold.co/1400x800/e5e7eb/6b7280?text=Wedding+B-Roll" data-gallery-index="0" aria-label="Open wedding b-roll video">
-          <video muted playsinline loop preload="metadata" poster="https://placehold.co/1400x800/e5e7eb/6b7280?text=Wedding+B-Roll">
-            <source src="videos/wedding_broll.webm" type="video/webm" />
-          </video>
-          <span class="play-mark" aria-hidden="true">▶</span>
-        </button>
-        <button class="gallery-tile tall crop-top" type="button" data-gallery-item data-gallery-index="1" aria-label="Open events and weddings photo 1">
-          <img src="https://placehold.co/900x1200/e5e7eb/6b7280?text=Events+%2F+Weddings" alt="Events and weddings media example 1" loading="lazy" />
-        </button>
-        <button class="gallery-tile medium crop-right" type="button" data-gallery-item data-gallery-index="2" aria-label="Open events and weddings photo 2">
-          <img src="https://placehold.co/1200x800/e5e7eb/6b7280?text=Event+Coverage" alt="Events and weddings media example 2" loading="lazy" />
-        </button>
-        <button class="gallery-tile small crop-bottom" type="button" data-gallery-item data-gallery-index="3" aria-label="Open events and weddings photo 3">
-          <img src="https://placehold.co/800x800/e5e7eb/6b7280?text=Wedding+Film" alt="Events and weddings media example 3" loading="lazy" />
-        </button>
-        <button class="gallery-tile medium crop-top" type="button" data-gallery-item data-gallery-index="4" aria-label="Open events and weddings photo 4">
-          <img src="https://placehold.co/1200x900/e5e7eb/6b7280?text=Cinematic+Moments" alt="Events and weddings media example 4" loading="lazy" />
-        </button>
-        <button class="gallery-tile wide crop-right" type="button" data-gallery-item data-gallery-index="5" aria-label="Open events and weddings photo 5">
-          <img src="https://placehold.co/1400x800/e5e7eb/6b7280?text=Highlight+Coverage" alt="Events and weddings media example 5" loading="lazy" />
-        </button>
-      </div>
-    </section>
 
     <section class="pricing-strip" aria-label="Wedding and event package starting prices">
       <div>
@@ -142,46 +111,20 @@
           </ul>
         </aside>
 
-        <form class="contact-form" action="#" method="post">
-          <label>
-            Name
-            <input type="text" name="name" autocomplete="name" required />
-          </label>
-
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required />
-          </label>
-
-          <label>
-            Service
-            <select name="service" required>
-              <option>Events / Weddings</option>
-              <option>Real Estate Media</option>
-              <option>Video Marketing Ads</option>
-            </select>
-          </label>
-
-          <label>
-            Project Details
-            <textarea name="message" rows="5" placeholder="Date, location, coverage hours, and anything else Josh should know."></textarea>
-          </label>
-
-          <button class="button primary" type="submit">Submit Inquiry</button>
-        </form>
+        <div class="google-form-wrap">
+          <iframe
+            class="google-form-frame"
+            title="Bishops Media inquiry form"
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdzf8NrI7qWFJkRljMxCz3Irtu58FCvj5BtbxRIutSVyq_fuQ/viewform?embedded=true"
+            width="640"
+            height="760"
+            loading="lazy">
+            Loading…
+          </iframe>
+        </div>
       </div>
     </section>
   </main>
-
-  <div class="lightbox" data-lightbox aria-hidden="true" role="dialog" aria-modal="true" aria-label="Events and weddings photo gallery">
-    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close gallery">×</button>
-    <button class="lightbox-control lightbox-prev" type="button" data-lightbox-prev aria-label="Previous image">‹</button>
-    <figure class="lightbox-frame">
-      <img src="" alt="" data-lightbox-image />
-      <video data-lightbox-video controls playsinline preload="metadata"></video>
-    </figure>
-    <button class="lightbox-control lightbox-next" type="button" data-lightbox-next aria-label="Next image">›</button>
-  </div>
 
   <footer class="site-footer">
     <a class="footer-brand" href="index.html" aria-label="Bishops Media home">

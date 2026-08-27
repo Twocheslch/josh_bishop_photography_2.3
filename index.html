@@ -67,8 +67,15 @@
       overflow: hidden;
     }
 
-    .reel-card video,
-    .event-preview img {
+    .reel-card video {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      background: var(--dark-soft);
+    }
+
+    .event-preview img,
+    .event-preview video {
       width: 100%;
       height: 460px;
       object-fit: cover;
@@ -111,6 +118,8 @@
     }
 
 
+
+
     @media (max-width: 900px) {
       .portfolio-block-header,
       .event-preview {
@@ -124,7 +133,8 @@
       }
 
       .reel-card video,
-      .event-preview img {
+      .event-preview img,
+      .event-preview video {
         height: 360px;
       }
     }
@@ -197,7 +207,9 @@
 
       <div class="service-grid" aria-label="Bishops Media services">
         <a class="service-card" href="video-marketing-ads.html" aria-label="Open Video Marketing Ads page">
-          <img src="images/video-marketing.jpg" alt="Video marketing ads work by Bishops Media" loading="lazy" />
+          <video autoplay muted playsinline loop preload="metadata" poster="images/video_thumbnails/joesph_smith_reel.webp" aria-label="Video marketing ads work by Bishops Media">
+            <source src="videos/video_ad_service_examples/joesph_smith_reel.webm" type="video/webm" />
+          </video>
           <div class="service-card-content">
             <span>01</span>
             <h3>Video Marketing Ads</h3>
@@ -205,7 +217,9 @@
         </a>
 
         <a class="service-card" href="real-estate-media.html" aria-label="Open Real Estate Media page">
-          <img src="images/real-estate-media.jpg" alt="Real estate media work by Bishops Media" loading="lazy" />
+          <video autoplay muted playsinline loop preload="metadata" poster="images/real-estate-media.jpg" aria-label="Real estate media work by Bishops Media">
+            <source src="videos/b_roll_sugar_city.webm" type="video/webm" />
+          </video>
           <div class="service-card-content">
             <span>02</span>
             <h3>Real Estate Media</h3>
@@ -213,7 +227,9 @@
         </a>
 
         <a class="service-card" href="events-weddings.html" aria-label="Open Events and Weddings page">
-          <img src="https://placehold.co/900x1200/e5e7eb/6b7280?text=Events+%2F+Weddings" alt="Events and weddings work by Bishops Media" loading="lazy" />
+          <video autoplay muted playsinline loop preload="metadata" poster="https://placehold.co/900x1200/e5e7eb/6b7280?text=Events+%2F+Weddings" aria-label="Events and weddings work by Bishops Media">
+            <source src="videos/wedding_broll.webm" type="video/webm" />
+          </video>
           <div class="service-card-content">
             <span>03</span>
             <h3>Events / Weddings</h3>
@@ -278,7 +294,9 @@
 
       <div class="portfolio-block" aria-labelledby="event-work-title">
         <div class="event-preview">
-          <img src="https://placehold.co/1200x800/e5e7eb/6b7280?text=Events+%2F+Weddings" alt="Events and weddings work by Bishops Media" loading="lazy" />
+          <video autoplay muted playsinline loop preload="metadata" poster="https://placehold.co/1200x800/e5e7eb/6b7280?text=Events+%2F+Weddings" aria-label="Events and weddings work by Bishops Media">
+            <source src="videos/wedding_broll.webm" type="video/webm" />
+          </video>
           <div>
             <div class="section-kicker">Events / Weddings</div>
             <h3 id="event-work-title">Cinematic storytelling for important moments.</h3>
@@ -340,34 +358,17 @@
           </ul>
         </aside>
 
-        <form class="contact-form" action="#" method="post">
-          <label>
-            Name
-            <input type="text" name="name" autocomplete="name" required />
-          </label>
-
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required />
-          </label>
-
-          <label>
-            Service
-            <select name="service" required>
-              <option value="">Choose a service</option>
-              <option>Video Marketing Ads</option>
-              <option>Real Estate Media</option>
-              <option>Events / Weddings</option>
-            </select>
-          </label>
-
-          <label>
-            Project Details
-            <textarea name="message" rows="5" placeholder="Date, location, square footage, coverage hours, or anything else Josh should know."></textarea>
-          </label>
-
-          <button class="button primary" type="submit">Submit Inquiry</button>
-        </form>
+        <div class="google-form-wrap">
+          <iframe
+            class="google-form-frame"
+            title="Bishops Media inquiry form"
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdzf8NrI7qWFJkRljMxCz3Irtu58FCvj5BtbxRIutSVyq_fuQ/viewform?embedded=true"
+            width="640"
+            height="760"
+            loading="lazy">
+            Loading…
+          </iframe>
+        </div>
       </div>
     </section>
   </main>

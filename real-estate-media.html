@@ -48,7 +48,9 @@
 
   <main id="main-content">
     <section class="page-hero" aria-label="Real estate media hero">
-      <img class="page-hero-image" src="images/real-estate-media.jpg" alt="Real estate media by Bishops Media" />
+      <video class="page-hero-image page-hero-video" autoplay muted playsinline loop preload="metadata" poster="images/real-estate-media.jpg" aria-label="Real estate media by Bishops Media">
+        <source src="videos/b_roll_sugar_city.webm" type="video/webm" />
+      </video>
       <div class="page-hero-overlay"></div>
 
       <div class="page-hero-content">
@@ -158,33 +160,17 @@
           </ul>
         </aside>
 
-        <form class="contact-form" action="#" method="post">
-          <label>
-            Name
-            <input type="text" name="name" autocomplete="name" required />
-          </label>
-
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required />
-          </label>
-
-          <label>
-            Service
-            <select name="service" required>
-              <option>Real Estate Media</option>
-              <option>Video Marketing Ads</option>
-              <option>Events / Weddings</option>
-            </select>
-          </label>
-
-          <label>
-            Project Details
-            <textarea name="message" rows="5" placeholder="Address, square footage, preferred date, and anything else Josh should know."></textarea>
-          </label>
-
-          <button class="button primary" type="submit">Submit Inquiry</button>
-        </form>
+        <div class="google-form-wrap">
+          <iframe
+            class="google-form-frame"
+            title="Bishops Media inquiry form"
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdzf8NrI7qWFJkRljMxCz3Irtu58FCvj5BtbxRIutSVyq_fuQ/viewform?embedded=true"
+            width="640"
+            height="760"
+            loading="lazy">
+            Loading…
+          </iframe>
+        </div>
       </div>
     </section>
   </main>

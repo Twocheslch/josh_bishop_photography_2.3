@@ -47,8 +47,18 @@
   </header>
 
   <main id="main-content">
-    <section class="page-hero" aria-label="Video marketing ads hero">
-      <img class="page-hero-image" src="images/video-marketing.jpg" alt="Video marketing ads by Bishops Media" />
+    <section class="page-hero video-triptych-hero" aria-label="Video marketing ads hero">
+      <div class="page-hero-image video-hero-triptych" aria-hidden="true">
+        <video autoplay muted playsinline loop preload="metadata" poster="images/video_thumbnails/joesph_smith_reel.webp">
+          <source src="videos/video_ad_service_examples/joesph_smith_reel.webm" type="video/webm" />
+        </video>
+        <video autoplay muted playsinline loop preload="metadata" poster="images/video_thumbnails/pest_informative.webp">
+          <source src="videos/video_ad_service_examples/pest_informative.webm" type="video/webm" />
+        </video>
+        <video autoplay muted playsinline loop preload="metadata" poster="images/video_thumbnails/tied_up.webp">
+          <source src="videos/video_ad_service_examples/tied_up.webm" type="video/webm" />
+        </video>
+      </div>
       <div class="page-hero-overlay"></div>
 
       <div class="page-hero-content">
@@ -131,33 +141,17 @@
           </ul>
         </aside>
 
-        <form class="contact-form" action="#" method="post">
-          <label>
-            Name
-            <input type="text" name="name" autocomplete="name" required />
-          </label>
-
-          <label>
-            Email
-            <input type="email" name="email" autocomplete="email" required />
-          </label>
-
-          <label>
-            Service
-            <select name="service" required>
-              <option>Video Marketing Ads</option>
-              <option>Real Estate Media</option>
-              <option>Events / Weddings</option>
-            </select>
-          </label>
-
-          <label>
-            Project Details
-            <textarea name="message" rows="5" placeholder="Business name, shoot date, video goals, and anything else Josh should know."></textarea>
-          </label>
-
-          <button class="button primary" type="submit">Submit Inquiry</button>
-        </form>
+        <div class="google-form-wrap">
+          <iframe
+            class="google-form-frame"
+            title="Bishops Media inquiry form"
+            src="https://docs.google.com/forms/d/e/1FAIpQLSdzf8NrI7qWFJkRljMxCz3Irtu58FCvj5BtbxRIutSVyq_fuQ/viewform?embedded=true"
+            width="640"
+            height="760"
+            loading="lazy">
+            Loading…
+          </iframe>
+        </div>
       </div>
     </section>
   </main>
@@ -167,7 +161,7 @@
     <button class="lightbox-control lightbox-prev" type="button" data-lightbox-prev aria-label="Previous video">‹</button>
     <figure class="lightbox-frame">
       <img src="" alt="" data-lightbox-image />
-      <video data-lightbox-video controls playsinline preload="metadata"></video>
+      <video data-lightbox-video controls autoplay playsinline preload="metadata"></video>
     </figure>
     <button class="lightbox-control lightbox-next" type="button" data-lightbox-next aria-label="Next video">›</button>
   </div>
