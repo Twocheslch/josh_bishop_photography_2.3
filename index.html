@@ -79,6 +79,7 @@
       width: 100%;
       height: 460px;
       object-fit: cover;
+      object-position: center center;
       background: var(--dark-soft);
     }
 
@@ -100,7 +101,7 @@
     .event-preview {
       display: grid;
       grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.55fr);
-      align-items: stretch;
+      align-items: center;
     }
 
     .event-preview div {
@@ -136,6 +137,11 @@
       .event-preview img,
       .event-preview video {
         height: 360px;
+      }
+
+      .event-preview img,
+      .event-preview video {
+        align-self: center;
       }
     }
 
@@ -208,7 +214,7 @@
       <div class="service-grid" aria-label="Bishops Media services">
         <a class="service-card" href="video-marketing-ads.html" aria-label="Open Video Marketing Ads page">
           <video autoplay muted playsinline loop preload="metadata" poster="images/video_thumbnails/joesph_smith_reel.webp" aria-label="Video marketing ads work by Bishops Media">
-            <source src="videos/video_ad_service_examples/joesph_smith_reel.webm" type="video/webm" />
+            <source src="videos/video_ad_service_examples/sugar_city_showcase_1.webm" type="video/webm" />
           </video>
           <div class="service-card-content">
             <span>01</span>
@@ -218,7 +224,7 @@
 
         <a class="service-card" href="real-estate-media.html" aria-label="Open Real Estate Media page">
           <video autoplay muted playsinline loop preload="metadata" poster="images/real-estate-media.jpg" aria-label="Real estate media work by Bishops Media">
-            <source src="videos/b_roll_sugar_city.webm" type="video/webm" />
+            <source src="videos/Final_560_3.webm" type="video/webm" />
           </video>
           <div class="service-card-content">
             <span>02</span>
@@ -251,8 +257,8 @@
 
         <div class="reel-grid">
           <article class="reel-card">
-            <video controls preload="metadata" playsinline poster="images/video_thumbnails/joesph_smith_reel.webp">
-              <source src="videos/video_ad_service_examples/joesph_smith_reel.webm" type="video/webm" />
+            <video controls preload="metadata" playsinline>
+              <source src="videos/video_ad_service_examples/sugar_city_showcase_1.webm" type="video/webm" />
             </video>
           </article>
 
@@ -279,7 +285,6 @@
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-01.webp" alt="Real estate media example 1" loading="lazy" />
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-03.webp" alt="Real estate media example 2" loading="lazy" />
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-04.webp" alt="Real estate media example 3" loading="lazy" />
-          <img src="images/example_shots_of_real_estate/white-black-boogaloo-05.webp" alt="Real estate media example 4" loading="lazy" />
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-06.webp" alt="Real estate media example 5" loading="lazy" />
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-08.webp" alt="Real estate media example 6" loading="lazy" />
           <img src="images/example_shots_of_real_estate/white-black-boogaloo-09.webp" alt="Real estate media example 7" loading="lazy" />

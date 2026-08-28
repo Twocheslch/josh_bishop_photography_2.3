@@ -21,7 +21,6 @@ images\video-marketing.jpg
 images\example_shots_of_real_estate\white-black-boogaloo-01.webp
 images\example_shots_of_real_estate\white-black-boogaloo-03.webp
 images\example_shots_of_real_estate\white-black-boogaloo-04.webp
-images\example_shots_of_real_estate\white-black-boogaloo-05.webp
 images\example_shots_of_real_estate\white-black-boogaloo-06.webp
 images\example_shots_of_real_estate\white-black-boogaloo-08.webp
 images\example_shots_of_real_estate\white-black-boogaloo-09.webp
@@ -43,7 +42,9 @@ scripts\main.js
 styles\styles.css
 videos\video_ad_service_examples
 videos\b_roll_sugar_city.webm
+videos\Final_560_3.webm
 videos\wedding_broll.webm
 videos\video_ad_service_examples\joesph_smith_reel.webm
 videos\video_ad_service_examples\pest_informative.webm
+videos\video_ad_service_examples\sugar_city_showcase_1.webm
 videos\video_ad_service_examples\tied_up.webm
